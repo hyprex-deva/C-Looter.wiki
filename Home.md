@@ -102,7 +102,7 @@ The main objective here is to destroy the correct Bewitching Orb four times in s
 The 12 Symbols are: 
 <div align=center>
 
-# ⊣  &nbsp; &nbsp; &nbsp; &nbsp; ⍑  &nbsp; &nbsp; &nbsp; &nbsp; ᒷ  &nbsp; &nbsp; &nbsp; &nbsp; ꖌ  &nbsp; &nbsp; &nbsp; &nbsp; ⨅  &nbsp; &nbsp; &nbsp; &nbsp; !¡  &nbsp; &nbsp; &nbsp; &nbsp; ꖎ  &nbsp; &nbsp; &nbsp; &nbsp; ᓭ  &nbsp; &nbsp; &nbsp; &nbsp; ||  &nbsp; &nbsp; &nbsp; &nbsp; ᒲ  &nbsp; &nbsp; &nbsp; &nbsp; ᑑ  &nbsp; &nbsp; &nbsp; &nbsp; 𝙹
+## ⊣  &nbsp; &nbsp; &nbsp; &nbsp; ⍑  &nbsp; &nbsp; &nbsp; &nbsp; ᒷ  &nbsp; &nbsp; &nbsp; &nbsp; ꖌ  &nbsp; &nbsp; &nbsp; &nbsp; ⨅  &nbsp; &nbsp; &nbsp; &nbsp; !¡  &nbsp; &nbsp; &nbsp; &nbsp; ꖎ  &nbsp; &nbsp; &nbsp; &nbsp; ᓭ  &nbsp; &nbsp; &nbsp; &nbsp; ||  &nbsp; &nbsp; &nbsp; &nbsp; ᒲ  &nbsp; &nbsp; &nbsp; &nbsp; ᑑ  &nbsp; &nbsp; &nbsp; &nbsp; 𝙹
 
 </div>
 
