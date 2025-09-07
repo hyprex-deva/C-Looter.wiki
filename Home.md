@@ -44,7 +44,7 @@ _Legends say The Corrupted Looter can be controlled if one knows to decrypt thes
 
 - ## **Lair**
 <div align=center>
-    <img src="https://i.imgur.com/iao6Gv3.png" width="600" height="300"/>
+    <img src="https://imgur.com/RKjlUwV" width="600" height="300"/>
 </div>
 This is the Main Arena where the Corrupted Looter spawns <br>
 
