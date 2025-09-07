@@ -334,19 +334,27 @@ _The Corrupted Looter Items are listed below._
 - It can take 2 to 3 Damage Phases to defeat the Corrupted Looter  
 
 # Patch Notes
+
 ## v1.0
+
 ## v2.0
-&nbsp; [\~] Health Increased <br>
-&nbsp; [\~] Balance Requirement decreased <br>
-&nbsp; [-] Looter's Essence Rune [Corrupted] and Empty Rune <br>
-&nbsp; [-] Looter's Essence and The Mystic Mage <br>
-&nbsp; [+] Bewitching Insight (Mechanic) <br>
-&nbsp; [+] Bewitching Matrix (Mob/Orb) <br>
-&nbsp; [\~] Bewitching Orb (Mob/Orb) <br>
-&nbsp; [+] Heart Speak (Mechanic) <br>
-&nbsp; [\~] Drops  <br>
-&nbsp; [\~] Strategies <br>
-<br>
+```
+[~] Health 
+  - Health increased to 1500 
+[~] Requirement 
+  - Balance requirement decreased to 150,000 
+  - Now you don't require Looter's Essence Rune [Corrupted] to enter the Lair 
+  - Subsequently Empty Rune, Looter's Essence and The Mystic Mage has been removed 
+[+] Bewitching Insight 
+  - Its a new Mechanic that's been added 
+  - It adds a new mob named Bewitching Matrix and existing Bewitching Orb has been reworked and added in here 
+[+] Heart Speak (Mechanic) 
+[~] Drops 
+  - All the Corrupted Looter Items has been reworked 
+[~] Strategies 
+  - Strategy has been changed due to the addition of new Skill and Mechanics
+```
+
 
 # Videos
 
