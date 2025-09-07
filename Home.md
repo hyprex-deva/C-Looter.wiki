@@ -220,19 +220,11 @@ Its a powerful red spell that surrounds a players who defuses the Heartstone. It
 
 
 # Drops
-
-<div align=center>
-    <img src="https://i.imgur.com/Etl0fA5.png" width="400" height="260"/>
-</div> 
-<br>
-
-
-**On Defeating the Corrupted Looter all the players in the Arena will get 1.5 M each.** <br>
-**Every time the Corrupted Looter is defeated, it has a 100% Chance of Dropping Looter Item or instead one can get a Corrupted Looter Item.** <br>
+**Every time the Corrupted Looter is defeated, it has a 8% Chance of dropping a Corrupted Looter Item.** <br>
 _The Corrupted Looter Items are listed below._
 
 
-<img align="left" width="500" height="370" src="https://i.imgur.com/XON1GTN.png">
+<img align="left" width="500" src="https://imgur.com/DKnfs71.png">
 <br>
 <br>
 <br>
@@ -245,7 +237,7 @@ _The Corrupted Looter Items are listed below._
 
 <br> 
 
-<img align="right" width="500" height="420" src="https://i.imgur.com/iapjObF.png">
+<img align="right" width="500" src="https://imgur.com/f8ySFAs.png">
 <br>
 <br>
 <br>
@@ -259,7 +251,7 @@ _The Corrupted Looter Items are listed below._
 
 <br>
 
-<img align="left" width="500" height="400" src="https://i.imgur.com/csGNNx0.png">
+<img align="left" width="500" src="https://imgur.com/65Olcze.png">
 <br>
 <br>
 <br>
@@ -273,7 +265,7 @@ _The Corrupted Looter Items are listed below._
 
 <br> 
 
-<img align="right" width="500" height="400" src="https://i.imgur.com/emX6sT7.png">
+<img align="right" width="500" src="https://imgur.com/EUw7hZi.png">
 <br>
 <br>
 <br>
@@ -287,7 +279,7 @@ _The Corrupted Looter Items are listed below._
 
 <br>
 
-<img align="left" width="500" height="400" src="https://i.imgur.com/dwU2svc.png">
+<img align="left" width="500" src="https://imgur.com/1BJeNVC.png">
 <br>
 <br>
 <br>
@@ -300,7 +292,7 @@ _The Corrupted Looter Items are listed below._
 
 <br> 
 
-<img align="right" width="500" height="395" src="https://i.imgur.com/rm8F9Ko.png">
+<img align="right" width="500" src="https://imgur.com/OxzoGvK.png">
 <br>
 <br>
 <br>
