@@ -115,6 +115,22 @@ The 12 Symbols are:
 
 
 # Mobs and Aura
+- ### Bewitching Orb
+Its the Orb that appears on top of every Symbol during the **Bewitching Insight** Mechanic, and you need to destroy the correct  Orb.
+
+<div align=center>
+<img align="center" width="500" height="280" src="https://imgur.com/nh9izTw.png">
+</div>
+
+
+- ### Bewitching Matrix
+Its an Orb that spawns during the **Bewitching Insight** Mechanic and stays in front of the Matrix where the Corrupted Looter gets locked. The Breaker of the correct Bewitching Orb must damage the Matrix to deposit the charge.
+
+<div align=center>
+<img align="center" width="500" height="280" src="https://imgur.com/lesmHue.png">
+</div>
+
+
 - ### Shaman
 Its a Mage which leaves behind a Totem when defeated.
 
