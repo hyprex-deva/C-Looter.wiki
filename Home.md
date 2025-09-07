@@ -108,8 +108,8 @@ The 12 Symbols are:
 
 <div align=center>
 <img align="center" width="500" height="280" src="https://imgur.com/mmsfww1.png">
-
-
+<br>
+<br>
 <img align="center" width="500" height="280" src="https://imgur.com/PAkqL3P.png">
 </div>
 
