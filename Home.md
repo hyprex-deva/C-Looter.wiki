@@ -334,9 +334,18 @@ _The Corrupted Looter Items are listed below._
 - It can take 2 to 3 Damage Phases to defeat the Corrupted Looter  
 
 # Patch Notes
-
-<br>
-<br>
+## v1.0
+## v2.0
+&nbsp; [\~] Health Increased <br>
+&nbsp; [\~] Balance Requirement decreased <br>
+&nbsp; [-] Looter's Essence Rune [Corrupted] and Empty Rune <br>
+&nbsp; [-] Looter's Essence and The Mystic Mage <br>
+&nbsp; [+] Bewitching Insight (Mechanic) <br>
+&nbsp; [+] Bewitching Matrix (Mob/Orb) <br>
+&nbsp; [\~] Bewitching Orb (Mob/Orb) <br>
+&nbsp; [+] Heart Speak (Mechanic) <br>
+&nbsp; [\~] Drops  <br>
+&nbsp; [\~] Strategies <br>
 <br>
 
 # Videos
