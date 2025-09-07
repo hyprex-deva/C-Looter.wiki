@@ -97,11 +97,18 @@ Looter starts casting a spell to provide it extra shields to protect it in comba
 <img align="center" width="500" height="280" src="https://i.imgur.com/VYpw7IW.png">
 </div>
 
-- ### Bewitching Orbs <br>
-The Looter bring forth magical orbs that pulse in and explode cursing the players not within its pulsing radius. The curse slowly takes away your money and health while at the same time giving you negative status effects
+- ### Bewitching Insight <br>
+The main objective here is to destroy the correct Bewitching Orb four times in sequence and deposit the energy into the Bewitching Matrix before the timer expires. And the insight is given to one of the 4 players randomly, whoever gets the Insight will see one of the 12 symbols on their screen which points to the Correct Bewitching Orb.
+The 12 Symbols are: 
+<div align=center>
+
+# ⊣  &nbsp; &nbsp; &nbsp; &nbsp; ⍑  &nbsp; &nbsp; &nbsp; &nbsp; ᒷ  &nbsp; &nbsp; &nbsp; &nbsp; ꖌ  &nbsp; &nbsp; &nbsp; &nbsp; ⨅  &nbsp; &nbsp; &nbsp; &nbsp; !¡  &nbsp; &nbsp; &nbsp; &nbsp; ꖎ  &nbsp; &nbsp; &nbsp; &nbsp; ᓭ  &nbsp; &nbsp; &nbsp; &nbsp; ||  &nbsp; &nbsp; &nbsp; &nbsp; ᒲ  &nbsp; &nbsp; &nbsp; &nbsp; ᑑ  &nbsp; &nbsp; &nbsp; &nbsp; 𝙹
+
+</div>
 
 <div align=center>
-<img align="center" width="500" height="280" src="https://i.imgur.com/Wt1G5XL.png">
+<img align="center" width="500" height="280" src="https://imgur.com/mmsfww1.png">
+<img align="center" width="500" height="280" src="https://imgur.com/PAkqL3P.png">
 </div>
 
 
