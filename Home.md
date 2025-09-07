@@ -44,7 +44,7 @@ _Legends say The Corrupted Looter can be controlled if one knows to decrypt thes
 
 - ## **Lair**
 <div align=center>
-    <img src="https://imgur.com/RKjlUwV" width="600" height="300"/>
+    <img src="https://imgur.com/RKjlUwV.png" width="800" height="400"/>
 </div>
 This is the Main Arena where the Corrupted Looter spawns <br>
 
@@ -59,74 +59,16 @@ This is the Heart of Corrupted Looter where players are spawned to complete mech
 _If one seeks to eradicate The Corruption, you have to get to its Core, 'The Heart'_
 
 # Requirements
-- A minimum balance of **2,500,000**
-- Can only join **600 secs** before the Corrupted Looter Spawns
+- A minimum balance of **150,000**
 - Only **4 players** are allowed inside the Lair
-- Only players **Empowered with corruption** from the **Looter's Essence Rune (Corrupted)** can enter and survive
-
-
-Q. What do you mean by "**Empowered with corruption**" ? <br>
-> To be able to get Empowered with Corruption one need to get their hands on **Looters Essence Rune [Corrupted]**.
-
-Q. How to get **Looter's Essence Rune [Corrupted]** ? <br>
-> One can trade the **Looters Essence Rune [Corrupted]** from The Mystic Mage named **Orin** who can be found in the Looter's Lair. 
-<br> One will need 1 **Empty Rune** and 10 **Looter's Essence** to trade.
-
-Q. What is **Empty Rune** ? <br>
-> Its an reusable item which can be traded with Orin for MCI.
-
-Q. What is **Looter's Essence** ? <br>
-> Its an item that is dropped after defeating a **Looter**
-
-
-
-<img align="left" width="500" height="220" src="https://i.imgur.com/yVRVHDU.png">
-<br>
-<br>
-<br>
-<br>
-
-### ← Looters Essence Rune [Corrupted]
-
-<br clear="left"/>
-<br>
-<img align="right" width="350" height="200" src="https://i.imgur.com/NMjveUW.png">
-<br>
-<br>
-<br>
-<br>
-
-### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Empty Rune →
-
-<br clear="right"/>
-<br>
-<img align="left" width="500" height="180" src="https://i.imgur.com/1T7ELYb.png">
-<br>
-<br>
-<br>
-<br>
-
-### ← Looter's Essence
-
-<br clear="left"/>
-<br>
-<img align="right" width="480" height="270" src="https://i.imgur.com/htYvgF1.png">
-<br>
-<br>
-<br>
-<br>
-
-### The Mystic Mage (Orin) →
-
-<br clear="right"/>
-
+- All **4 players** are required to complete the mechanics and defeat The Corrupted Looter.
 
 
 # Stats
 - ### **Max Health** ❤️❤️❤️ <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1000 HP (500 Hearts) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1500 HP (750 Hearts) <br>
 - ### **Shield Nucleation Shields** 💛💛💛<br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;50 Absorption Hearts <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;100 HP (50 Absorption Hearts) <br>
 - ### **Base Damage** ⚔️⚔️⚔️ <br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;10 (5 Hearts) per Hit 
 
