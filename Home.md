@@ -149,7 +149,14 @@ Two of them spawns in the Lair they the Navigators who knows the way to the Corr
 Its a Magical Orb that drops after the Shaman is defeated. It gives the Aura of Decaying which is required to defuse to the Deathstone.
 
 <div align=center>
-<img align="center" width="500" height="280" src="https://i.imgur.com/4eemPzt.png">
+<img align="center" width="500" height="280" src="https://imgur.com/egRJcOo.png">
+</div>
+
+- ### Corrupted Husk
+It spawn above the symbols that are in the floor, so it has 6 spawn locations in total. Players can kill this to extend the time of the life of Totem. And only the player having the buff Decay Deadlock can destroy the Corrupted Husk.
+
+<div align=center>
+<img align="center" width="500" height="280" src="https://imgur.com/FylJD6C.png">
 </div>
 
 - ### Miners
