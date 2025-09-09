@@ -66,7 +66,7 @@ _If one seeks to eradicate The Corruption, you have to get to its Core, 'The Hea
 
 # Stats
 - ### **Max Health** ❤️❤️❤️ <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1500 HP (750 Hearts) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;15000 HP (7500 Hearts) <br>
 - ### **Shield Nucleation Shields** 💛💛💛<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;100 HP (50 Absorption Hearts) <br>
 - ### **Base Damage** ⚔️⚔️⚔️ <br>
@@ -146,14 +146,14 @@ Two of them spawns in the Lair they the Navigators who knows the way to the Corr
 </div>
 
 - ### Totem
-Its a Magical Orb that drops after the Shaman is defeated. It gives the Aura of Decaying which is required to defuse to the Deathstone.
+Its a Magical Orb that drops after the Shaman is defeated. It gives the Aura of Decaying which is required to defuse the Deathstone. It also gives Decay Deadlock after depositing the Aura of Decaying back to the totem. The Totem has a life of 25 seconds, one can extend it by destroying the Corrupted Husk.
 
 <div align=center>
 <img align="center" width="500" height="280" src="https://imgur.com/egRJcOo.png">
 </div>
 
 - ### Corrupted Husk
-It spawn above the symbols that are in the floor, so it has 6 spawn locations in total. Players can kill this to extend the time of the life of Totem. And only the player having the buff Decay Deadlock can destroy the Corrupted Husk.
+It spawn above the symbols that are in the floor, so it has 6 spawn locations in total. Players can kill this to extend the life of Totem. And only the player having the buff Decay Deadlock can destroy the Corrupted Husk.
 
 <div align=center>
 <img align="center" width="500" height="280" src="https://imgur.com/FylJD6C.png">
@@ -237,6 +237,10 @@ _The Corrupted Looter Items are listed below._
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 
 ### ← Corrupted Looter Helmet
 
@@ -245,6 +249,10 @@ _The Corrupted Looter Items are listed below._
 <br> 
 
 <img align="right" width="500" src="https://imgur.com/f8ySFAs.png">
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -265,6 +273,10 @@ _The Corrupted Looter Items are listed below._
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 
 ### ← Corrupted Looter Leggings
 
@@ -273,6 +285,10 @@ _The Corrupted Looter Items are listed below._
 <br> 
 
 <img align="right" width="500" src="https://imgur.com/EUw7hZi.png">
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -292,6 +308,10 @@ _The Corrupted Looter Items are listed below._
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 
 ### ← Corrupted Looter's Crowbar
 
@@ -300,6 +320,10 @@ _The Corrupted Looter Items are listed below._
 <br> 
 
 <img align="right" width="500" src="https://imgur.com/OxzoGvK.png">
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -355,11 +379,12 @@ _The Corrupted Looter Items are listed below._
 [+] Bewitching Insight 
   - Its a new Mechanic that's been added 
   - It adds a new mob named Bewitching Matrix and existing Bewitching Orb has been reworked and added in here 
-[+] Heart Speak (Mechanic) 
+[~] Totem
+  - A timer is added indicating the life of the Totem before is despawns
 [~] Drops 
   - All the Corrupted Looter Items has been reworked 
 [~] Strategies 
-  - Strategy has been changed due to the addition of new Skill and Mechanics
+  - Strategy has been changed due to the addition/changes of new Skill and Mechanics
 ```
 
 
