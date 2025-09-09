@@ -59,14 +59,14 @@ This is the Heart of Corrupted Looter where players are spawned to complete mech
 _If one seeks to eradicate The Corruption, you have to get to its Core, 'The Heart'_
 
 # Requirements
-- A minimum balance of **150,000**
+- A minimum balance of **500,000**
 - Only **4 players** are allowed inside the Lair
 - All **4 players** are required to complete the mechanics and defeat The Corrupted Looter.
 
 
 # Stats
 - ### **Max Health** ❤️❤️❤️ <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;15000 HP (7500 Hearts) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1500 HP (750 Hearts) <br>
 - ### **Shield Nucleation Shields** 💛💛💛<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;100 HP (50 Absorption Hearts) <br>
 - ### **Base Damage** ⚔️⚔️⚔️ <br>
@@ -127,7 +127,7 @@ Its the Orb that appears on top of every Symbol during the **Bewitching Insight*
 Its an Orb that spawns during the **Bewitching Insight** Mechanic and stays in front of the Matrix where the Corrupted Looter gets locked. The Breaker of the correct Bewitching Orb must damage the Matrix to deposit the charge.
 
 <div align=center>
-<img align="center" width="500" height="280" src="https://imgur.com/hhmxk5g.png">
+<img align="center" width="500" height="280" src="https://imgur.com/yqbjNSs.png">
 </div>
 
 
@@ -373,7 +373,7 @@ _The Corrupted Looter Items are listed below._
 [~] Health 
   - Health increased to 1500 
 [~] Requirement 
-  - Balance requirement decreased to 150,000 
+  - Balance requirement decreased to 500,000 
   - Now you don't require Looter's Essence Rune [Corrupted] to enter the Lair 
   - Subsequently Empty Rune, Looter's Essence and The Mystic Mage has been removed 
 [+] Bewitching Insight 
