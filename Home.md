@@ -66,7 +66,7 @@ _If one seeks to eradicate The Corruption, you have to get to its Core, 'The Hea
 
 # Stats
 - ### **Max Health** ❤️❤️❤️ <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1500 HP (750 Hearts) <br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;3000 HP (1500 Hearts) <br>
 - ### **Shield Nucleation Shields** 💛💛💛<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;100 HP (50 Absorption Hearts) <br>
 - ### **Base Damage** ⚔️⚔️⚔️ <br>
@@ -386,7 +386,7 @@ If someone seeks to defeat the Corrupted Looter, they will need a team of 4 play
 ## v2.0
 ```
 [~] Health 
-  - Health increased to 1500 
+  - Health increased to 3000 
 [~] Requirement 
   - Balance requirement decreased to 500,000 
   - Now you don't require Looter's Essence Rune [Corrupted] to enter the Lair 
