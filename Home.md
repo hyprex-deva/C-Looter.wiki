@@ -342,27 +342,42 @@ _The Corrupted Looter Items are listed below._
 
 # Strategies
 
-- If someone seeks to defeat the Corrupted Looter, they will need a team of 4 players, as Teamwork is the key here.
-- As the Corrupted Looter spawns, try to stay away as much as possible, As it is Immune to Damage and can steal Money from your Pockets. So be careful.
-- The First Mechanics after The Corrupted Looter spawns is Shield Nucleation, In which all 4 players need to stay as close as possible to the Corrupted Looter. If 1 or more players fail to do so, All the players get crystalized and the Corrupted Looter gets Shield Nucleation Shields.
-- After some time the next Mechanic is triggered 'Bewitching'. The Corrupted Looter will be spawning 4 Bewitching Orbs one after another at random locations near him and players need to get close to the Bewitching Orb, Whoever fails to do so gets Bewitched.
-- After some time the Corrupted Looter gets locked inside a Matrix and 3 different Mobs are spawned in the middle of the Lair, 1 Shaman and 2 Navigators.
+If someone seeks to defeat the Corrupted Looter, they will need a team of 4 players, as Teamwork is the key here. All the Skills and Mechanics of the Corrupted Looter can be divided mainly into two parts. (This is not Normal and Enraged Phase of the Corrupted Looter. Don't get confused.)
+### Bewitching Insight
+- As the Corrupted Looter spawns you can start damaging it.
+- The first Mechanic after The Corrupted Looter spawns is Shield Nucleation, In which all 4 players need to stay as close as possible to the Corrupted Looter. If 1 or more players fail to do so, All the players get crystalized and the Corrupted Looter gets Shield Nucleation Shields.
+- After sometime next mechanic starts and a Bewitching Orb is spawn on top of all the 12 Symbols. The Objective here is to destroy the correct Bewitching Orb four times in sequence and deposit the energy into the Bewitching Matrix before the timer expires.
+- A Bewitching Matrix appears with a wipe timer, if not fully charged before the timer ends, its a wipe.
+- One random player receives the Insight buff. This player alone can see which of the 12 orbs is the correct target.
+- Any player (not just the Insight holder) can destroy an orb. When a player destroys the correct orb, they gain the Bewitch Breaker buff.
+- The Breaker must damage the Matrix to deposit the charge. Once deposited, the Breaker gets a Breaker Lockout debuff. This prevents them from becoming a Breaker again until the mechanic ends.
+- After the correct orb is destroyed and deposited, A new random player gets the Insight buff. Team repeats the process: identify → destroy orb → deposit.
+- This process must be done 4 total times. When successful, The Matrix despawns and all Bewitching Orbs despawn as well.
+- As this mechanic ends we enter into the Heart Speak part.
+### Heart Speak
+- As this mechanic starts Corrupted Looter gets locked inside a Matrix and 3 different Mobs are spawned in the middle of the Arena, 1 Shaman and 2 Navigators.
 - The Navigators are to be killed by 2 players and only after the Navigators are killed one player can kill the Shaman.
-- The players who kill the Navigator instantly get Teleported into the Heart. Now the Players in the Heart has to locate a symbol that is glowing (Heartstone) and defuse it and also tell the symbol to their other teammates who are in the Lair.
+#### Inside the Heart (For Penumbra)
+- The players who kill the Navigator instantly get Teleported into the Heart. Now the Players in the Heart has to locate a symbol that is glowing (Heartstone) and defuse it and also tell the symbol to their other teammates who are in the Corrupted Void.
 - To defuse the Heartstone one needs to stand on the platform close to the Heartstone. While Defusing make sure you don't fall off the platform as there are Hellmoths with Knockback Hoes who can knock you off the platform.
-- As soon the Heartstone gets defused both the Players get teleported into the Lair and one of the players will have a red aura called Penumbra.
-- Meanwhile in Lair as a player kills the Shaman, a random player from the Lair gets a purple aura called Aura of Decay.
+- As soon the Heartstone gets defused both the Players get teleported into the Corrupted Void and one of the players will have a red aura called Penumbra.
+#### Inside the Corrupted Void (For Umbra)
+- Meanwhile in Corrupted Void as a player kills the Shaman, a random player out of the 2 gets a purple aura called Aura of Decay.
 - The player with the Aura of Decay can keep the aura only for 30 secs, so they need to deposit the aura back to the Totem by right-clicking it with an empty hand. And if the timer runs out it's a Wipe.
 - As the 1st player Deposits the Aura of Decay back to the totem, he/she gets a red aura called Decay Deadlock for 30 secs. During this 30 sec that player can't take the Aura of Decay. Simultaneously The Aura of Decay that has been transferred into the Totem also has a timer of 30 secs, So now the 2nd player has to pick up the Aura of Decay back from the Totem by hitting the Totem, if failed to do so its a wipe.
 - The catch in the above point is, whenever someone deposits the Aura of Decay back to the Totem, it casts a Red Spell around itself and at least one player is required to stay in the ring. If both the players are outside the Ring it's a Wipe. Adding to that there is a chance of spawning Miners inside the Red Spell, if a Miner hits someone, he/she gets the Decaylock for 30 sec. <br>
 *For Example : If the 1st player deposits the Aura of Decay to the Totem and by chance, the 2nd player gets hit by a Miner, now no one can pick the Aura of Decay back, so the timer would run out, and it's a Wipe.*
-- While the 2 players are cycling the aura in the Lair, the players from the Heart will tell the symbol which is glowing. On the top of Each Symbol, there is a Deathstone. Now the Players in the Lair need to recognize the correct symbol and Defuse it by Killing its Deathstone. If someone damages the wrong Deathstone it's a Wipe.
-- The catch in the above point is that the Correct Deathstone can only be damaged by a Player only if he/she has the Aura of Decay. The point of Circling the Aura in Lair is that you need to have that aura to Defuse a Deathstone.
-- As soon as a player Defuses the Deathstone, he/she will receive a Purple Aura called Umbra.
-- Now both the players with Penumbra and Umbra are in the Lair. In front of the Matrix where the Corrupted Looter got locked, there is an Orb named Corrupted Matrix, both the players need to deposit their respective aura into the Corrupted Matrix by Right-clicking it.
-- When both the Umbra and Penumbra are deposited into the Corrupted Matrix, the Corrupted Looter is freed from the Matrix and gets teleported to the middle of the Lair. Now the Corrupted Looter is vulnerable to damage but only for 30 secs.
-- When the 30 secs of Damage Phase ends the Corrupted Looter is again Immune and you have to go through all the Phases starting from Shield Nucleation to again get to the Damage phase.
-- It can take 2 to 3 Damage Phases to defeat the Corrupted Looter  
+- The Totem also has Life Fading timer of 25 seconds, if this timer runs out its a wipe. One can extend this Life Fading timer by destroying Corrupted Husk.
+- Corrupted Husk spawns along with the Totem and can only spawn above one of the 6 Symbols that are present in the floor. Only the player with the Decay Deadlock buff can destroy the Corrupted Husk.
+- In short the 2 players need to cycle the Aura of Decay between the Totem and the Player. Alongside that you can keep an eye on the Life Fading timer and extend it whenever necessary.
+- While all this is happening, the players from the Heart will tell the symbol which is glowing. Inside the Corrupted Void there is a Deathstone on top of each Symbol, now the Players in the Corrupted Void need to recognize the correct symbol and Defuse it by destroying its Deathstone. If someone damages the wrong Deathstone it's a Wipe.
+- The catch in the above point is that the Correct Deathstone can only be damaged by a Player only if he/she has the Aura of Decay. The point of Circling the Aura of Decay is that you need to have that aura to Defuse a Deathstone.
+- As soon as a player Defuses the correct Deathstone, he/she will receive a Purple Aura called Umbra.
+#### After the players have got both the Umbra and Penumbra
+- Now both the players with Penumbra and Umbra are in the Corrupted Void. In front of the Matrix where the Corrupted Looter got locked, there is an Orb named Corrupted Matrix, both the players need to deposit their respective aura into the Corrupted Matrix by Right-clicking it.
+- When both the Umbra and Penumbra are deposited into the Corrupted Matrix, the Corrupted Looter is freed from the Matrix and gets teleported to the middle of the arena. Now the Corrupted Looter is vulnerable and can be damaged.
+- This marks the end of a cycle and the Corrupted Looter will start again from the start of Bewitching Insight.
+- It can take a few cycles to defeat the Corrupted Looter. 
 
 # Patch Notes
 
@@ -391,7 +406,7 @@ _The Corrupted Looter Items are listed below._
 # Videos
 
 [![Fight](https://i.imgur.com/YV9LUHK.png)](https://www.youtube.com/watch?v=bPvuIAp_l2E)
-
+> v1.0 Fight <br>
 > Click the above photo to get directed into the video
 
 # Gallery
