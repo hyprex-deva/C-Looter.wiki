@@ -62,6 +62,7 @@ _If one seeks to eradicate The Corruption, you have to get to its Core, 'The Hea
 - A minimum balance of **500,000**
 - Only **4 players** are allowed inside the Lair
 - All **4 players** are required to complete the mechanics and defeat The Corrupted Looter.
+- Not being Dumb.
 
 
 # Stats
