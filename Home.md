@@ -345,7 +345,7 @@ _The Corrupted Looter Items are listed below._
 
 If someone seeks to defeat the Corrupted Looter, they will need a team of 4 players, as Teamwork is the key here. All the Skills and Mechanics of the Corrupted Looter can be divided mainly into two parts. (This is not Normal and Enraged Phase of the Corrupted Looter. Don't get confused.)
 ### Bewitching Insight
-- As the Corrupted Looter spawns you can start damaging it.
+- As the Corrupted Looter spawns, it is immune to damage and you need to complete a set of mechanics to get the Corrupted Looter to its Damage Phase.
 - The first Mechanic after The Corrupted Looter spawns is Shield Nucleation, In which all 4 players need to stay as close as possible to the Corrupted Looter. If 1 or more players fail to do so, All the players get crystalized and the Corrupted Looter gets Shield Nucleation Shields.
 - After sometime next mechanic starts and a Bewitching Orb is spawn on top of all the 12 Symbols. The Objective here is to destroy the correct Bewitching Orb four times in sequence and deposit the energy into the Bewitching Matrix before the timer expires.
 - A Bewitching Matrix appears with a wipe timer, if not fully charged before the timer ends, its a wipe.
